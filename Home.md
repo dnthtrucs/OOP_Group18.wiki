@@ -11,7 +11,7 @@ Dự án này là một hệ thống quản lý bãi gửi xe, giúp tối ưu h
 * Thống kê số xe trong bãi và thu nhập của bãi xe
 ## UML Dự Án
 1. UML Communication Diagram
-Quanlibaiguixe/UML/uml1.png
+![UML](Quanlibaiguixe/UML/uml1.png)
 2. UML Use-case
 * Use-case quản lý người dùng
 * Use-case quản lý khách hàng
